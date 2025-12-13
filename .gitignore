@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Results - organized by run folders, keep README
+results/run_*
+results/*.log
+results/*.json
+
+# Test coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Session storage
+cyberagents.db
+sessions/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+.dockerignore

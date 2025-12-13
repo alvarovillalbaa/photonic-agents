@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  cyberagents:
+    build:
+      context: .
+      target: production
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./data:/app/data
+    environment:
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    command: ["--help"]
+    profiles: ["cli"]
+
+  # Optional: PostgreSQL for persistent storage
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: cyberagents
+      POSTGRES_USER: cyberagents
+      POSTGRES_PASSWORD: cyberagents
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    profiles: ["db"]
+
+  # Optional: Redis for caching and sessions
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    profiles: ["cache"]
+
+  # Optional: MinIO for object storage
+  minio:
+    image: minio/minio:latest
+    environment:
+      MINIO_ACCESS_KEY: cyberagents
+      MINIO_SECRET_KEY: cyberagents123
+    volumes:
+      - minio_data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    command: ["server", "/data", "--console-address", ":9001"]
+    profiles: ["storage"]
+
+volumes:
+  postgres_data:
+  minio_data:
