@@ -1,5 +1,9 @@
 # CyberAgents
 
+<!-- project-family:start -->
+> **Project family:** [Agent Infrastructure](https://github.com/alvarovillalbaa#agent-infrastructure) · **Area:** Security automation
+<!-- project-family:end -->
+
 A deploy-anywhere (local/cloud/on-prem) multi-agent system that ingests a local code repository, builds a complete security inventory, identifies & prioritizes vulnerabilities, and ships actionable remediations (patches + PR-ready diffs), using handoffs and an agent-as-tool "attack" subagent.
 
 Built on the OpenAI **Agents SDK (Python)** primitives: **Agents, Handoffs, Sessions, Guardrails, Tracing**.
