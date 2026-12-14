@@ -4,6 +4,13 @@
 > **Project family:** [Agent Infrastructure](https://github.com/alvarovillalbaa#agent-infrastructure) · **Area:** Security automation
 <!-- project-family:end -->
 
+Local assessment, 2026-11-16: this directory owns a CyberAgents software
+prototype; its name does not establish a photonics research scope. Some paths
+currently use mock findings and empty SDK guardrail lists, so report output is
+not established scanner evidence. See the
+[scope, provenance and recovery disposition](docs/research-workspace-disposition.md)
+before interpreting the capability descriptions below as verified behavior.
+
 A deploy-anywhere (local/cloud/on-prem) multi-agent system that ingests a local code repository, builds a complete security inventory, identifies & prioritizes vulnerabilities, and ships actionable remediations (patches + PR-ready diffs), using handoffs and an agent-as-tool "attack" subagent.
 
 Built on the OpenAI **Agents SDK (Python)** primitives: **Agents, Handoffs, Sessions, Guardrails, Tracing**.
