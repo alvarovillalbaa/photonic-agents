@@ -1,0 +1,111 @@
+{
+  "schema_version": "legacy-owner-disposition-verification/1.0.0",
+  "recorded_date": "2026-11-16",
+  "repository": "photonic-agents",
+  "status": "PASS_WITH_EXPLICIT_LIMITS",
+  "ownership": "Separate legacy repository; not an added physical/support portfolio study",
+  "local_git_state": {
+    "branch": "main",
+    "head": "fb97441c5fac84e0ff0af26a7afc40fd973090b3",
+    "tree": "9db6d1865e237f6b3c5786a322740a6145c93bfa",
+    "tracked_files": 74,
+    "initial_status": "clean",
+    "configured_origin": {
+      "host": "github.com",
+      "path": "/alvarovillalbaa/photonic-agents.git"
+    }
+  },
+  "remote_state": "Configured origin inspected locally only; no fetch, synchronization or publication claim",
+  "local_instructions": "No repository-local AGENTS.md found; parent research-workspace AGENTS.md and current task instructions applied",
+  "disposition": {
+    "scope": "CyberAgents software prototype; no photonics scope evidenced by inspected sources",
+    "finding": "Pipeline replaces returned vulnerability result with hard-coded mock findings; SDK guardrail methods return empty lists; handoff setup commented out",
+    "next_boundary": "One explicitly offline owned-fixture contract binding scanner output versus simulations to actual fixture paths/bytes and intended SDK version; no live target/provider/security readiness proof"
+  },
+  "changes": [
+    "README.md",
+    "docs/research-workspace-disposition.md",
+    "docs/results/2026/11-16/legacy-disposition-verification.json"
+  ],
+  "source_and_document_sha256": {
+    "README.md": {
+      "bytes": 10112,
+      "sha256": "8d5ec1d9c0179e6dae626aea90fcdf6576a433cf1fab433662ab8717d0483fd4"
+    },
+    "cyberagents/core/agents/base.py": {
+      "bytes": 8936,
+      "sha256": "d5be8e4d1351d633d27adaf2d46aa4a2df4f95ef18cd5f44fb3e3161741bf930"
+    },
+    "cyberagents/core/orchestration/pipeline.py": {
+      "bytes": 14868,
+      "sha256": "798bf0170b323f5a41a1613ffb182a0f2a606e8622a51b702dfad89293de77b9"
+    },
+    "cyberagents/tools/sandbox/executor.py": {
+      "bytes": 2224,
+      "sha256": "63b51de7792e9eea3858138eade6c3a21ad709ac2e011eb03666ac49044ac74e"
+    },
+    "docs/implementation_plan.md": {
+      "bytes": 15170,
+      "sha256": "7b037c7c0127278d40facd9e02fc3492f2a34e020ae6653540d3e5cde9882dd3"
+    },
+    "docs/research-workspace-disposition.md": {
+      "bytes": 2823,
+      "sha256": "c3c9f468d80f215eff2598e80f6cabd35392fba68df801b4f58b23da02c56696"
+    },
+    "pyproject.toml": {
+      "bytes": 3542,
+      "sha256": "9fde88ffd20bb356f4e9f8dce9c300ae057a629ea8d018752240d3c846809e50"
+    }
+  },
+  "checks": [
+    {
+      "command": "pwd; git status --short (separate read-only calls)",
+      "status": "PASS",
+      "purpose": "Confirm separate owner and preserve preexisting changes"
+    },
+    {
+      "command": "rg --files plus selected local README/docs/source reads",
+      "status": "PASS",
+      "scope": "Explicit inspected source list only; not an exhaustive audit"
+    },
+    {
+      "command": "git rev-parse HEAD and HEAD^{tree}; git branch --show-current; sanitized configured-origin inventory",
+      "status": "PASS",
+      "scope": "Local metadata, no network"
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS",
+      "scope": "Documentation edits only"
+    }
+  ],
+  "recovery": "Compare recovered branches, exact source/artifact hashes and original provenance in this owner before applying changes. Preserve conflicts/unknowns separately; no overlay, synchronization, relocation or authority inferred from names.",
+  "not_performed": [
+    "package/dependency/environment changes",
+    "provider calls",
+    "security-agent execution or target scans",
+    "training or model/data downloads",
+    "compiler/emulator/heavy-toolchain builds",
+    "new benchmark or accuracy measurement",
+    "commits, branch changes, publication or root registry edits"
+  ],
+  "empirical_or_scientific_acceptance": "not_established",
+  "physical_validation": false,
+  "fresh_installation": false,
+  "temporary_resources_removed": true,
+  "final_verification": {
+    "head_unchanged": true,
+    "local_links_checked": 8,
+    "preservation_files_checked": 0,
+    "source_hashes_checked": 7,
+    "status": "PASS",
+    "tracked_changes": [
+      "README.md"
+    ],
+    "source_files_unchanged_after_receipt_binding": true,
+    "local_link_targets_exist": true,
+    "git_diff_check": "PASS",
+    "scope": "Documentation and selected source/provenance only; no broad runtime tests"
+  },
+  "live_process_handles": 0
+}
