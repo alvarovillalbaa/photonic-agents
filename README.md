@@ -332,3 +332,5 @@ MIT License - see LICENSE file for details.
 ---
 
 **Built with ❤️ by Alvaro Pe**
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
